@@ -1,0 +1,180 @@
+{
+  "last_scan": "2026-12-30 11:22",
+  "seen": {
+    "proyo:ilanlar/bosch-production-engineer-smart-start": {
+      "company": "Bosch Türkiye",
+      "tier": "priority",
+      "title": "Production Engineer Smart Start",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/trendyol-data-science-professionals-llm-core-nlp": {
+      "company": "Trendyol",
+      "tier": "priority",
+      "title": "Data Science Professionals (LLM & Core NLP)",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/eczacibasi-kariyer-deneyim-surusu-stajyeri-eskisehir": {
+      "company": "Eczacıbaşı Topluluğu",
+      "tier": "priority",
+      "title": "Kariyer Deneyim Sürüşü (KDS) Stajyeri - Eskişehir",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/eczacibasi-kariyer-deneyim-surusu-stajyeri-bulut-teknolojileri-ve-haberlesme-servisleri": {
+      "company": "Eczacıbaşı Topluluğu",
+      "tier": "priority",
+      "title": "Kariyer Deneyim Sürüşü Stajyeri - Bulut Teknolojileri ve Haberleşme Servisleri",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/yapi-kredi-teknoloji-business-analyst-generative-ai": {
+      "company": "Yapı Kredi Teknoloji",
+      "tier": "priority",
+      "title": "Business Analyst ‘Generative AI’",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/trendyol-data-engineer": {
+      "company": "Trendyol",
+      "tier": "priority",
+      "title": "Data Engineer",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/analog-devices-rf-design-engineering-intern": {
+      "company": "Analog Devices",
+      "tier": "priority",
+      "title": "RF Design Engineering Intern",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/avci-arge-teknoloji-avci-arge-teknoloji-uzun-donem-stajyerler": {
+      "company": "AVCI Arge Teknoloji",
+      "tier": "other_eem",
+      "title": "Uzun Dönem Stajyerler",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/dicle-elektrik-intern-muhendis-programi": {
+      "company": "Dicle Elektrik",
+      "tier": "priority",
+      "title": "İntern Mühendis Programı",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/netas-test-muhendisi-genel-basvuru": {
+      "company": "Netaş",
+      "tier": "priority",
+      "title": "Test Mühendisi - Genel Başvuru",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/t3-fpv-dron-akademisi-staj-programi": {
+      "company": "T3 Vakfı",
+      "tier": "other_eem",
+      "title": "T3 FPV Dron Akademisi Staj Programı",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/baykar-arka-uc-yazilim-uzmani": {
+      "company": "BAYKAR",
+      "tier": "priority",
+      "title": "Arka Uç Yazılım Uzmanı",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/baykar-nesne-tabanli-yazilim-muhendisi": {
+      "company": "BAYKAR",
+      "tier": "priority",
+      "title": "Nesne Tabanlı Yazılım Mühendisi",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/ge-healthcare-options-upgrades-and-cpo-leader-tca": {
+      "company": "GE HealthCare Türkiye",
+      "tier": "priority",
+      "title": "Options, Upgrades and CPO Leader, TCA",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/analog-devices-associate-engineer-product-applications": {
+      "company": "Analog Devices",
+      "tier": "priority",
+      "title": "Associate Engineer, Product Applications",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/analog-devices-associate-engineer-rf-design-engineering": {
+      "company": "Analog Devices",
+      "tier": "priority",
+      "title": "Associate Engineer, RF Design Engineering",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/veralto-videojet-field-service-engineer-saha-servis-muhendisi": {
+      "company": "Veralto / Videojet",
+      "tier": "other_eem",
+      "title": "Field Service Engineer / Saha Servis Mühendisi",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/pladis-ulker-electrical-maintenance-engineer": {
+      "company": "Pladis Ülker",
+      "tier": "other_eem",
+      "title": "Electrical Maintenance Engineer",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/baykar-devops-sistem-guvenilirligi-muhendisi-sre": {
+      "company": "BAYKAR",
+      "tier": "priority",
+      "title": "DevOps / Sistem Güvenilirliği Mühendisi (SRE)",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/veralto-videojet-part-time-service-team-intern": {
+      "company": "Veralto / Videojet",
+      "tier": "other_eem",
+      "title": "Part-time Service Team Intern",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/cyber-quanta-uzun-donem-stajyer": {
+      "company": "Cyber Quanta",
+      "tier": "other_eem",
+      "title": "Uzun Dönem Stajyer",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/denizler-medikal-uzun-donem-stajyer": {
+      "company": "Denizler Medikal",
+      "tier": "other_eem",
+      "title": "Uzun Dönem Stajyer",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/empatik-ar-ge-muhendisi-sensor-elektromanyetik-ve-fotonik-teknolojiler": {
+      "company": "Empatik",
+      "tier": "other_eem",
+      "title": "AR-GE MÜHENDİSİ (Sensör, Elektromanyetik ve Fotonik Teknolojiler)",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "proyo:ilanlar/empatik-guc-elektronigi-donanim-tasarim-muhendisi": {
+      "company": "Empatik",
+      "tier": "other_eem",
+      "title": "Güç Elektroniği Donanım Tasarım Mühendisi",
+      "first_seen": "2026-12-30",
+      "active": true
+    },
+    "toptalent:turkcell-gncytnk-talent-camp": {
+      "company": "Turkcell",
+      "tier": "priority",
+      "title": "GNÇYTNK Talent Camp - CLOUD Turkcell İstanbul Anadolu",
+      "first_seen": "2026-12-30",
+      "active": true
+    }
+  }
+}
