@@ -1,0 +1,37 @@
+name: Günlük EEM Başvuru Taraması
+
+on:
+  schedule:
+    # Her gün 06:00 UTC = 09:00 Türkiye saati (UTC+3)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo dosyalarını indir
+        uses: actions/checkout@v4
+
+      - name: Python kurulumu
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Canlı ilanları tara ve index.html dosyasını güncelle
+        run: python3 update_site.py
+
+      - name: Değişiklik varsa kaydet ve yayınla
+        run: |
+          git config user.name "EEM Takip Botu"
+          git config user.email "eem-takip-bot@users.noreply.github.com"
+          git add index.html data/gorulen_ilanlar.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Otomatik günlük ilan güncellemesi"
+            git push
+          else
+            echo "Yeni değişiklik yok."
+          fi
